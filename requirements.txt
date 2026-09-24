@@ -1,0 +1,8 @@
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.6.1
+pandas==2.2.3
+tqdm==4.67.1
+PyYAML==6.0.2
+torch==2.7.0
+torch-geometric==2.6.1
